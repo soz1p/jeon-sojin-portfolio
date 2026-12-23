@@ -1,6 +1,6 @@
-# Jeon Sojin · Graphics Portfolio
+# Jeon Sojin · Portfolio
 
-전소진의 그래픽스·물리 시뮬레이션 포트폴리오 웹사이트입니다.
+소프트웨어 엔지니어(C/C++) 전소진의 포트폴리오 웹사이트입니다.
 
 ## 파일 구성
 
